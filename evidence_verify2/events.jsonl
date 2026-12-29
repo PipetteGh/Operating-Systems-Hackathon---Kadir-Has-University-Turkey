@@ -1,0 +1,19 @@
+{"seq": 1, "type": "RESET", "job_id": null, "worker_id": null, "detail": {"worker_count": 2, "capacity": 20, "policy": "FCFS"}, "ts_wall": 1798187224.731365, "ts_mono": 805996.3287803}
+{"seq": 2, "type": "SUBMITTED", "job_id": "J001", "worker_id": null, "detail": {"type": "WAIT", "priority": 3, "client_tag": null}, "ts_wall": 1798187224.7325492, "ts_mono": 805996.3299633}
+{"seq": 3, "type": "QUEUED", "job_id": "J001", "worker_id": null, "detail": {"position": 1}, "ts_wall": 1798187224.7328246, "ts_mono": 805996.3302389}
+{"seq": 4, "type": "SUBMITTED", "job_id": "J002", "worker_id": null, "detail": {"type": "WAIT", "priority": 1, "client_tag": null}, "ts_wall": 1798187224.7330415, "ts_mono": 805996.3304555}
+{"seq": 5, "type": "QUEUED", "job_id": "J002", "worker_id": null, "detail": {"position": 2}, "ts_wall": 1798187224.7334607, "ts_mono": 805996.3308752}
+{"seq": 6, "type": "STARTED", "job_id": "J001", "worker_id": "W1", "detail": {"type": "WAIT", "priority": 3}, "ts_wall": 1798187224.7336879, "ts_mono": 805996.3311022}
+{"seq": 7, "type": "STARTED", "job_id": "J002", "worker_id": "W2", "detail": {"type": "WAIT", "priority": 1}, "ts_wall": 1798187224.7340581, "ts_mono": 805996.3314727}
+{"seq": 8, "type": "COMPLETED", "job_id": "J002", "worker_id": "W2", "detail": {"result": "W(50) completed", "error": null}, "ts_wall": 1798187224.7849758, "ts_mono": 805996.3823902}
+{"seq": 9, "type": "COMPLETED", "job_id": "J001", "worker_id": "W1", "detail": {"result": "W(50) completed", "error": null}, "ts_wall": 1798187224.7853258, "ts_mono": 805996.3827399}
+{"seq": 10, "type": "GATE_PAUSE", "job_id": null, "worker_id": null, "detail": {"scope": "dispatch"}, "ts_wall": 1798187225.1338046, "ts_mono": 805996.731224}
+{"seq": 11, "type": "SUBMITTED", "job_id": "J003", "worker_id": null, "detail": {"type": "WAIT", "priority": 0, "client_tag": null}, "ts_wall": 1798187225.1341498, "ts_mono": 805996.7315642}
+{"seq": 12, "type": "QUEUED", "job_id": "J003", "worker_id": null, "detail": {"position": 1}, "ts_wall": 1798187225.1342573, "ts_mono": 805996.7316715}
+{"seq": 13, "type": "GATE_RELEASE", "job_id": null, "worker_id": null, "detail": {"scope": "dispatch"}, "ts_wall": 1798187225.3345163, "ts_mono": 805996.9319318}
+{"seq": 14, "type": "GATE_HOLD", "job_id": "J003", "worker_id": null, "detail": {"scope": "job"}, "ts_wall": 1798187225.335125, "ts_mono": 805996.9325396}
+{"seq": 15, "type": "STARTED", "job_id": "J003", "worker_id": "W1", "detail": {"type": "WAIT", "priority": 0}, "ts_wall": 1798187225.3355246, "ts_mono": 805996.9329387}
+{"seq": 16, "type": "GATE_RELEASE", "job_id": "J003", "worker_id": null, "detail": {"scope": "job"}, "ts_wall": 1798187225.536049, "ts_mono": 805997.1334649}
+{"seq": 17, "type": "COMPLETED", "job_id": "J003", "worker_id": "W1", "detail": {"result": "W(30) completed", "error": null}, "ts_wall": 1798187225.567058, "ts_mono": 805997.1644723}
+{"seq": 18, "type": "SHUTDOWN_REQUEST", "job_id": null, "worker_id": null, "detail": {}, "ts_wall": 1798187225.9367416, "ts_mono": 805997.5341571}
+{"seq": 19, "type": "SHUTDOWN_COMPLETE", "job_id": null, "worker_id": null, "detail": {"waiting": 0, "running": 0}, "ts_wall": 1798187225.9380364, "ts_mono": 805997.5354522}

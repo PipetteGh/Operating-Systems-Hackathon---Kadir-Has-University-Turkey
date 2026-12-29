@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Local scratch evidence (not part of the submission)
+evidence_smoke/
+
+# Runtime logs (regenerable; large)
+evidence/events.jsonl
+evidence/file_jobs.jsonl
+
+# Individual E26 notes, PDF reports and traces are tracked (public repo + private ZIP)
+
+# OS / editor
+.DS_Store
+Thumbs.db
